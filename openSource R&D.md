@@ -1,4 +1,4 @@
 # Summary
 
-- [Keycloak](r&d-keycloak/index.md)
+- [Keycloak](r&d-keycloak/index)
 - MinIO
