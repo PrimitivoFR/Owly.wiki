@@ -84,6 +84,16 @@ Add your port binding to the service named `server`.
 
 And if your stack is already running, just type `docker-compose -f docker-compose.yml -f docker-compose.dev.yml restart server`.
 
+### Testing your methods
+
+Don't waste your time writing a gRPC client to call your methods.. Just run the compose-stack and use [evans CLI](https://github.com/ktr0731/evans).
+
+The command you'll have to use to connect is:
+
+`evans -r repl -p PORT_NUMBER`
+
+Then, refer to the evans CLI doc to learn how to use it (or dm me).
+
 
 
 **You're now ready to Go :)**
