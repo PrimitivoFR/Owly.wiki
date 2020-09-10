@@ -130,4 +130,28 @@ Response:
 `http://localhost:9200/_cat/indices?v&pretty`
 
 
+## How we could add data for messages in Owly
 
+
+|Method|URL|
+|------|---|
+|`POST`|localhost:9200/CHATROOM_ID/message|
+
+```JSON
+{
+    "authorUUID":"4A",
+    "chatroomID":"CHATROOM_ID",
+    "authorNAME":"Kassandra",
+    "content":"It's raining in L.A :(",
+    "timestamp":126890,
+    "hasFileAttached":true,
+    "attach":[
+        {
+            "fileName":"rain.png",
+            "bucket":"CHATROOM_ID"
+        }
+    ],
+    "isAnswer": true,
+    "answersTo":"MESSAGE_ID"
+}
+```
